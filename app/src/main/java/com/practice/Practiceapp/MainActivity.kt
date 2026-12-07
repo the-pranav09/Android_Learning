@@ -11,6 +11,8 @@ import androidx.compose.material3.Text
 import androidx.compose.runtime.Composable
 import androidx.compose.ui.Modifier
 import androidx.compose.ui.tooling.preview.Preview
+import com.practice.Practiceapp.jetpack_compose.Create_Card
+import com.practice.Practiceapp.jetpack_compose.State
 import com.practice.Practiceapp.ui.theme.PracticeAppTheme
 
 class MainActivity : ComponentActivity() {
@@ -20,10 +22,8 @@ class MainActivity : ComponentActivity() {
         setContent {
             PracticeAppTheme {
                 Scaffold(modifier = Modifier.fillMaxSize()) { innerPadding ->
-                    Greeting(
-                        name = "Android",
-                        modifier = Modifier.padding(innerPadding)
-                    )
+//                    Create_Card()
+                    State()
                 }
             }
         }
