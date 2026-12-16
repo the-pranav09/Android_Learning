@@ -20,15 +20,15 @@ import androidx.compose.runtime.setValue
 
 //State define current situation of the app.
 //ex:- when you click on counter "+" then increase the number.
-//State use to change the current state(situation) and also automatically render the screen.
+//State use to change the current state(situation) and also automatically render on the screen.
 //when state change in jetpack compose then ui automatically render.
 
 @Preview(showBackground = true)
 @Composable
 
-fun State(){
+fun ChangeState(){
 
-    var count by remember { mutableStateOf(0)} //"remember" hold the and remember the value & "mutableStateOf" help to change the value.
+    var count by remember { mutableStateOf(0)} //"remember" hold and remember the value & "mutableStateOf" help to change the value.
 
     Column(
         modifier = Modifier.fillMaxSize(),
