@@ -48,7 +48,7 @@ fun Longin(){
     var G_Account_ID by remember { mutableStateOf( value = "") }
     var G_Password by remember { mutableStateOf(value = "") }
 
-    val context = LocalContext.current
+    val context = LocalContext.current //show current active screen or current activity konsi chal rahi hai. taaki Android system ko pata ho ki Toast kahan dikhana hai.
 
     Column(
         modifier = Modifier.fillMaxSize().padding(20.dp),
