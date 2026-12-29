@@ -25,7 +25,8 @@ class MainActivity : ComponentActivity() {
                 Scaffold(modifier = Modifier.fillMaxSize()) { innerPadding ->
 //                    Create_Card()
 //                    ChangeState()
-                    ScrollTest()
+//                    ScrollTest()
+                    NavigationHost()
                 }
             }
         }

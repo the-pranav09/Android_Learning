@@ -38,11 +38,12 @@ import androidx.compose.material.icons.filled.Person
 import androidx.compose.material.icons.filled.Lock
 import androidx.compose.material.icons.filled.Password
 import androidx.compose.ui.platform.LocalContext
+import androidx.navigation.NavController
 
 
-@Preview(showBackground = true, showSystemUi = true)
+//@Preview(showBackground = true, showSystemUi = true)
 @Composable
-fun Longin(){
+fun Login(navController: NavController){
 
     var G_Name by remember { mutableStateOf(value = "") }
     var G_Account_ID by remember { mutableStateOf( value = "") }
@@ -119,6 +120,13 @@ fun Longin(){
 
                 if(G_Name.isNotEmpty() && G_Account_ID.isNotEmpty() && G_Password.isNotEmpty()){
                     Toast.makeText(context, "Ready to Play $G_Name", Toast.LENGTH_LONG).show() // show the  toast message.
+
+                    navController.navigate(Routs.UiScreen(
+                        name = G_Name,
+                        id = G_Account_ID,
+                        pass = G_Password
+                    )) // Rout the next screen after clicking on button.
+
                 }else{
                     Toast.makeText(context, "Please Fill all Fields", Toast.LENGTH_LONG).show()
                 }
