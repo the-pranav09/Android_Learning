@@ -1,7 +1,7 @@
 plugins {
     alias(libs.plugins.android.application)
     alias(libs.plugins.kotlin.compose)
-    kotlin("plugin.serialization") version "2.5.0"
+    kotlin("plugin.serialization") version "2.2.10"
 }
 
 android {
@@ -54,7 +54,8 @@ dependencies {
     androidTestImplementation(libs.androidx.junit)
     debugImplementation(libs.androidx.compose.ui.test.manifest)
     debugImplementation(libs.androidx.compose.ui.tooling)
-    val nav_version = "2.10.2"
+    val nav_version = "2.8.5"
 
     implementation("androidx.navigation:navigation-compose:$nav_version")
-    implementation("org.jetbrains.kotlinx:kotlinx-serialization-json:1.13.0")}
+    implementation("org.jetbrains.kotlinx:kotlinx-serialization-json:1.7.3")
+}
